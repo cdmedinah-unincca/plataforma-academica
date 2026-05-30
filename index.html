@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Transistores y Circuitos Integrados | Aplicaciones en la vida real</title>
+    <link rel="stylesheet" href="styles/simulator.css">
+</head>
+
+<body>
+    <div class="main-wrapper">
+        <header class="header">
+            <nav class="navbar">
+                <div class="nav-brand">
+                    <img src="assets/images/logo_inca.png" alt="Logo">
+                </div>
+                <div class="tittle">
+                    <h1>Transistores y Circuitos Integrados</h1>
+                </div>
+            </nav>
+        </header>
+
+        <div class="two-columns">
+            <!-- COLUMNA 1 -->
+            <div class="family-card">
+                <div class="family-header" style="border-bottom-color: #2b7e3a;">
+                    <div class="family-badge">TRANSISTORES</div>
+                    <p>BJT, MOSFET, JFET · Interruptores electrónicos y amplificadores</p>
+                </div>
+                <div class="demo-inner">
+                    <div class="sim-block">
+                        <div class="sim-title">EJEMPLO: Sensor de luz (lámpara automática)</div>
+                        <div class="hover-explanation">
+                            <div class="hover-label">¿Dónde hay transistores en tu casa?</div>
+                            <div class="tooltip-deep">
+                                <strong>TRANSISTORES EN LA VIDA REAL:</strong><br><br>
+                                • <strong>BJT NPN/PNP:</strong> Fuentes de alimentación, amplificadores de audio,
+                                controles de volumen, juguetes.<br>
+                                • <strong>MOSFET:</strong> Cargadores de celular, fuentes switching, control de motores
+                                (drones, aspiradoras robot).<br>
+                                • <strong>JFET:</strong> Instrumentos musicales, pedales de guitarra, equipos de
+                                medición.<br><br>
+                                <strong>Ejemplo cotidiano:</strong> La luz de tu nevera que se enciende al abrir la
+                                puerta usa un transistor (sensor hall o interruptor mecánico controlado por un
+                                transistor). Las tiras LED que cambian de color usan MOSFETS para manejar altas
+                                corrientes. Cualquier amplificador de sonido (PC, parlantes Bluetooth) contiene docenas
+                                de transistores.
+                            </div>
+                        </div>
+                        <div class="control-slider">
+                            <label>Luz ambiental (simula LDR):</label>
+                            <input type="range" id="transistorLight" min="0" max="100" value="25">
+                            <span id="transLightValue" class="value-badge">Noche (25%) → LED On</span>
+                        </div>
+                        <div class="led-demo">
+                            <span>💡 Lámpara / Motor / Actuador</span>
+                            <div class="bulb" id="transistorBulb"></div>
+                            <span id="transistorState">ENCENDIDO</span>
+                        </div>
+                        <div class="hover-explanation">
+                            <div class="hover-label">Función: interruptor sin partes móviles</div>
+                            <div class="tooltip-deep">
+                                Un transistor puede estar en <strong>corte (apagado)</strong> o <strong>saturación
+                                    (encendido)</strong> como un interruptor. En este ejemplo, cuando la luz es baja (
+                                <40%), la corriente de base (o tensión puerta) activa el transistor y permite el paso de
+                                    corriente hacia la carga. Así funcionan las lámparas solares, los sensores de
+                                    movimiento y los circuitos de protección de baterías.<br><br>
+                                    También se usan como <strong>amplificadores</strong> en radios, micrófonos y
+                                    etapas de audio. En modo activo, una pequeña variación en la base genera una
+                                    variación mucho mayor en colector.
+                            </div>
+                        </div>
+                    </div>
+                    <div class="sim-block">
+                        <div class="sim-title">Variedades y aplicaciones reales</div>
+                        <div class="hover-explanation">
+                            <div class="hover-label">Transistores de potencia en autos y electrodomésticos</div>
+                            <div class="tooltip-deep">
+                                Los transistores de potencia (MOSFET de alta corriente) controlan motores de lavadoras,
+                                ventiladores, taladros inalámbricos y el compresor de neveras inverter. En un automovil
+                                eléctrico, cientos de transistores IGBT gestionan la tracción. También los encontrarás
+                                en los reguladores de velocidad de los secadores de pelo.<br><br>
+                                <strong>Tipos clave:</strong> BJT (bajo costo), MOSFET (alta velocidad, bajo
+                                consumo), IGBT (alta tensión). Los circuitos integrados modernos contienen millones de
+                                transistores microscópicos.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- COLUMNA 2 -->
+            <div class="family-card">
+                <div class="family-header" style="border-bottom-color: #c2410c;">
+                    <div class="family-badge">CIRCUITOS INTEGRADOS</div>
+                    <p>NE555, OpAmps, Lógica digital, Reguladores, Microcontroladores</p>
+                </div>
+                <div class="demo-inner">
+                    <div class="sim-block">
+                        <div class="sim-title">CI NE555: Generador de pulsos (intermitente)</div>
+                        <div class="hover-explanation">
+                            <div class="hover-label">Dónde ves un 555 sin darte cuenta</div>
+                            <div class="tooltip-deep">
+                                <strong>EL REY DE LOS TEMPORIZADORES:</strong><br>
+                                • <strong>Intermitentes de automovil:</strong> el clásico "tic-tac" lo genera un 555 (o
+                                variantes).<br>
+                                • <strong>Luces navideñas parpadeantes, juguetes electrónicos, sirenas de
+                                    juguete.</strong><br>
+                                • <strong>Control PWM:</strong> para regular la velocidad de pequeños motores o el
+                                brillo de LEDs.<br><br>
+                                El 555 en modo astable (oscilador) se usa en alarmas, generadores de tonos y circuitos
+                                de "touch". En modo monoestable actúa como temporizador: por ejemplo, una luz que se
+                                apaga sola tras unos segundos en armarios o pasillos.
+                            </div>
+                        </div>
+                        <div class="control-slider">
+                            <label>Frecuencia (velocidad parpadeo):</label>
+                            <input type="range" id="icFreq" min="0.6" max="12" step="0.2" value="2.5">
+                            <span id="freqValue" class="value-badge">2.5 Hz (intermitente auto)</span>
+                        </div>
+                        <div class="led-demo">
+                            <span>⚠️ Señal de salida / LED indicador</span>
+                            <div class="bulb" id="icBulb"></div>
+                            <span id="icState">PARPADEANDO</span>
+                        </div>
+                        <div class="hover-explanation">
+                            <div class="hover-label">Otros CI famosos en la vida real</div>
+                            <div class="tooltip-deep">
+                                <strong>FAMILIAS DE CIRCUITOS INTEGRADOS:</strong><br>
+                                • <strong>Amplificadores operacionales (LM358, LM324):</strong> acondicionadores de
+                                sensores, ecualizadores, fuentes de alimentación.<br>
+                                • <strong>Reguladores de voltaje (LM7805, LM317):</strong> cargadores USB, fuentes de
+                                router, televisores.<br>
+                                • <strong>CI de lógica digital (74HC00, 4000 series):</strong> calculadoras, máquinas
+                                arcade, sistemas embebidos básicos.<br>
+                                • <strong>Microcontroladores (ATmega, PIC):</strong> el cerebro de hornos microondas,
+                                lavadoras, drones, juguetes programables.<br><br>
+                                Prácticamente cualquier dispositivo con pilas o enchufe contiene al menos un CI.
+                            </div>
+                        </div>
+                    </div>
+                    <div class="sim-block">
+                        <div class="sim-title">De lo simple a lo complejo: lógica y microcontroladores</div>
+                        <div class="hover-explanation">
+                            <div class="hover-label">Cómo los CI hacen "inteligente" un dispositivo</div>
+                            <div class="tooltip-deep">
+                                Los circuitos integrados han evolucionado desde simples puertas lógicas (AND, OR) hasta
+                                procesadores con miles de millones de transistores. Tu smartphone, smart TV o nevera
+                                inteligente funcionan gracias a CI complejos.<br><br>
+                                En electrónica cotidiana, un simple CI 555 puede remplazar docenas de transistores
+                                discretos para hacer un temporizador. Hoy en día también se usan <strong>CI de efecto
+                                    Hall</strong> (detección de imanes en puertas de nevera), <strong>CI de gestión de
+                                    batería</strong> (protección de celulares) y <strong>CI de audio</strong>
+                                (amplificadores de clase D en parlantes portátiles).
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <footer class="footer">
+            <p>Cristian David Medina Hernández - Código: 90108</p>
+            <p>Ingeniería de Software III - Profesor: Andrés Eduardo Rivera Gómez</p>
+            <p>&copy; 2026 Simulador Transistores y CI - Universidad INCCA de Colombia</p>
+        </footer>
+    </div>
+
+    <script src="scripts/simulator.js"></script>
+</body>
+
+</html>

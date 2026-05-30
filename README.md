@@ -14,3 +14,4 @@ El presente proyecto se trata de la creación de una plataforma académica.
 | Fecha  | Descripción |
 | ------------- |:-------------:|
 | 30-MAY-26      | Estructura y contenido inicial     |
+| 30-MAY-26      | Adición de logo y contenido index.html     |
